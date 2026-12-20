@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wooden Hexagon Light Panels with WLED and Hidden Buttons — Bill of Material</title>
+  <style>
+    :root { color-scheme: light; --ink:#10141a; --muted:#647080; --line:#d7dce3; --soft:#f5f7fa; --dark:#0f1724; --accent:#d95f21; --link:#0645ad; }
+    body { margin:0; font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:#fff; }
+    header { background:linear-gradient(135deg,#0b0f16,#182334); color:white; padding:2.5rem min(7vw,5rem); }
+    header p { margin:.3rem 0 0; color:#cbd5e1; }
+    main { max-width:1180px; margin:0 auto; padding:2rem min(4vw,2rem) 4rem; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,4rem); letter-spacing:-.04em; }
+    h2 { margin:2rem 0 .75rem; font-size:1.2rem; text-transform:uppercase; letter-spacing:.06em; color:var(--dark); }
+    h2 span { color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0; }
+    .meta { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
+    .meta a, .meta span { color:white; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.45rem .75rem; text-decoration:none; }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .card strong { display:block; font-size:1.8rem; }
+    table { width:100%; border-collapse:collapse; border:1px solid var(--line); }
+    th, td { padding:.7rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { background:#eef2f6; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#384252; }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    .qty { white-space:nowrap; font-weight:700; width:5rem; }
+    a { color:var(--link); }
+    .primary-link { font-weight:700; color:#a44416; }
+    .muted, .empty { color:var(--muted); }
+    footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
+    .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const refHost = (() => {
+        try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { return ''; }
+      })();
+      const inferredSource = params.get('utm_source') || params.get('src') ||
+        (refHost.includes('printables') ? 'printables' :
+         refHost.includes('makerworld') ? 'makerworld' :
+         refHost.includes('thingiverse') ? 'thingiverse' :
+         refHost.includes('github') ? 'github' : 'direct');
+      const campaign = params.get('utm_campaign') || "wooden-hexagon-light-panels";
+      document.querySelectorAll('a[data-affiliate-link="1"]').forEach((a) => {
+        try {
+          const u = new URL(a.href, window.location.href);
+          if (!u.searchParams.has('utm_source')) u.searchParams.set('utm_source', inferredSource);
+          if (!u.searchParams.has('utm_medium')) u.searchParams.set('utm_medium', 'bom_page');
+          if (!u.searchParams.has('utm_campaign')) u.searchParams.set('utm_campaign', campaign);
+          if (!u.searchParams.has('utm_content')) u.searchParams.set('utm_content', a.dataset.affiliateProvider || 'affiliate');
+          a.href = u.toString();
+          a.rel = 'noopener sponsored nofollow';
+          a.target = '_blank';
+        } catch (_) {}
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <p>Bill of Material</p>
+    <h1>Wooden Hexagon Light Panels with WLED and Hidden Buttons</h1>
+    <p>Clickable browser version for ordering and build planning.</p>
+    <div class="meta"><span>Revision 2026-12-20</span><span>26 rows</span><a href="https://github.com/ToolKnox/hawkridge-wooden-hexagon-light-panels">Open 3D model listing</a></div>
+  </header>
+  <main>
+    <div class="summary">
+      <div class="card"><span>Rows</span><strong>26</strong></div>
+      <div class="card"><span>Total quantity</span><strong>134</strong></div>
+      <div class="card"><span>Updated</span><strong>2026-12-20</strong></div>
+    </div>
+    <section class="category"><h2>Electronics <span>8 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>ESP32 D1 mini board (ESP32-WROOM-32, 40 pin, USB)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2uqSmhf">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/PtJwB">Amazon / Geniuslink</a></td><td>Runs WLED. The D1 mini size fits the printed electronics enclosure. AE: pick CP2104 Drive Type-C.</td></tr>
+<tr><td class="qty">1</td><td><strong>WS2812B LED strip, 60 LED/m, 5 V, 10 mm wide, 5 m</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3mrBn2d">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/msLs">Amazon / Geniuslink</a></td><td>144 LEDs (36 pieces of 4) = 2.4 m. AE: pick 5m 60 IP30 (white or black PCB).</td></tr>
+<tr><td class="qty">1</td><td><strong>3-pin JST SM LED pigtail pairs, 15 cm, male + female</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2uNzgj3">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/tTVi5">Amazon / Geniuslink</a></td><td>One pair per panel: one half is the input lead, the other the output lead. AE: pick 10 Pairs.</td></tr>
+<tr><td class="qty">1</td><td><strong>5 V 4 A plug-in power adapter, 5.5 x 2.1 mm plug, US plug</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4aZHBiV?SearchText=5V+4A+power+adapter+5.5x2.1mm">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/eFTCF3z">Amazon / Geniuslink</a></td><td>Feeds the ESP32 and all 144 LEDs; WLED limits the LEDs to 2000 mA. Pick 5V 4A, US plug, 5.5 x 2.1 mm.</td></tr>
+<tr><td class="qty">1</td><td><strong>DC extension cable 5.5 x 2.1 mm, white, 3 m</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4U8K2eZ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/rjDAYlD">Amazon / Geniuslink</a></td><td>The male plug is cut off; the cable is soldered into the first panel and the adapter plugs in. AE: pick 3M.</td></tr>
+<tr><td class="qty">×4</td><td><strong>12 x 12 x 7.3 mm tactile push button with round cap</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4nELckH">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/O78ZBZP">Amazon / Geniuslink</a></td><td>Hidden buttons behind the first panel (2 for on/off, 2 for presets). Pick 12x12x7.3 mm with caps.</td></tr>
+<tr><td class="qty">1</td><td><strong>1000 uF 16 V electrolytic capacitor</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4rvkETT">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/KxLyy24">Amazon / Geniuslink</a></td><td>Across 5 V and GND where the power cable enters the first panel. AE: pick 16V 1000UF 20PCS.</td></tr>
+<tr><td class="qty">1</td><td><strong>330 ohm resistor, 1/4 W</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3EWnDQd">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/P8Y3e">Amazon / Geniuslink</a></td><td>In series in the LED data line at the ESP32 (GPIO 2). AE: pick 330R.</td></tr></tbody></table></section><section class="category"><h2>Wire <span>3 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Solid core hookup wire, 22 AWG, kit</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4cqLZxP">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/sm2ce">Amazon / Geniuslink</a></td><td>Short links between the LED pieces at each corner (5 V, data, GND). AE: pick 22AWG, 5 meters.</td></tr>
+<tr><td class="qty">1</td><td><strong>Silicone hook-up wire, 26 AWG</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4kMZLbJ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/A81Bm">Amazon / Geniuslink</a></td><td>Button wires and the ESP32 data, 5 V and GND leads. AE: pick 26AWG.</td></tr>
+<tr><td class="qty">1</td><td><strong>Heat shrink tubing assortment</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c33Elmj7">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/l1zc">Amazon / Geniuslink</a></td><td>Covers the connector joints in every hub. 2:1 assortment.</td></tr></tbody></table></section><section class="category"><h2>Materials <span>3 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×7</td><td><strong>Plywood sheet, 8-10 mm (5/16-3/8 in), 12 x 12 in</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3wuxtRr?SearchText=plywood+board+10mm">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/9R9C">Amazon / Geniuslink</a></td><td>One 200 x 175 mm blank per sheet: 6 panels plus 1 spare. Pick 3/8 in or 8-10 mm, 12 x 12 in.</td></tr>
+<tr><td class="qty">1</td><td><strong>Water-based clear varnish, satin, 1 qt or smaller</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3wuxtRr?SearchText=water+based+wood+varnish+clear">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Dw6qCGr">Amazon / Geniuslink</a></td><td>Three thin coats on the face and edges of every panel. Pick clear satin, water based.</td></tr>
+<tr><td class="qty">1</td><td><strong>Sandpaper sheets, 180 grit</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4e6Uwol">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/8jLKye">Amazon / Geniuslink</a></td><td>Sands the hexagon edges to the line, the faces and between varnish coats. AE: pick 180Grit.</td></tr></tbody></table></section><section class="category"><h2>Hardware <span>4 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×62</td><td><strong>M3 brass heat-set threaded insert, 5 mm OD</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3VgTvfX">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/fI2Wf">Amazon / Geniuslink</a></td><td>12 per hub (5 hubs) + 2 in the enclosure, into the 4.4 mm holes. Needs 5 mm OD. AE: pick M3xL4xOD5, 100PCS.</td></tr>
+<tr><td class="qty">×20</td><td><strong>M3 x 12 mm socket head cap screw</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3GRPzI5">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Gjl97X">Amazon / Geniuslink</a></td><td>Four per link (5 links join 6 panels) into the inserts. AE: pick M3 50pcs, 12mm.</td></tr>
+<tr><td class="qty">×20</td><td><strong>#6 x 3/4 in (3.5 x 19 mm) flat head wood screw</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c39rg8e1">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/eh7G0v">Amazon / Geniuslink</a></td><td>Four per hub into the panel back (5 hubs). AE: pick 150pcs (holds 25 x M3.5x20).</td></tr>
+<tr><td class="qty">1</td><td><strong>Picture hanging nails, about 1 in</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4ekIw3b">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/MEHdHbw">Amazon / Geniuslink</a></td><td>One per panel; the hubs hook over the nail heads on a printed step. AE: pick 140pcs.</td></tr></tbody></table></section><section class="category"><h2>Supplies <span>3 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>PLA filament, white, 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3iafkEp">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/gkHFv">Amazon / Geniuslink</a></td><td>5 hubs, the electronics enclosure, the links and the four jigs. AE: pick 1KG White.</td></tr>
+<tr><td class="qty">1</td><td><strong>Rosin-core solder wire, 0.8 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c38sIszP">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/KcxO3PC">Amazon / Geniuslink</a></td><td>About 300 joints: 216 pads on the 36 LED pieces plus the leads. Pick 0.8 mm.</td></tr>
+<tr><td class="qty">1</td><td><strong>Small cable ties, 100 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4KDzxq9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/IldCon">Amazon / Geniuslink</a></td><td>Hold the ESP32 in the enclosure and tidy the leads. Pick 100 mm x 2.5 mm.</td></tr></tbody></table></section><section class="category"><h2>Tools <span>5 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Soldering iron kit with stand</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3c3DceZ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/rDxC">Amazon / Geniuslink</a></td><td>Tins the 216 strip pads and joins the LED pieces, leads and buttons. AE: pick 110V US PLUG.</td></tr>
+<tr><td class="qty">1</td><td><strong>Heat-set insert soldering tip set</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3JmJZVj">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/A053KVl">Amazon / Geniuslink</a></td><td>Presses the 62 M3 inserts. AE: pick Heat insert tips (tips only); check they fit your iron.</td></tr>
+<tr><td class="qty">1</td><td><strong>Mini hot glue gun with glue sticks</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3WpgmvP">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/8nISXI">Amazon / Geniuslink</a></td><td>Covers the LED joints and fixes the hidden buttons. AE: pick Plug Type US.</td></tr>
+<tr><td class="qty">1</td><td><strong>13 mm (1/2 in) Forstner drill bit</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4csLjD3?SearchText=forstner+bit+13mm">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/ZslY">Amazon / Geniuslink</a></td><td>Drills the 4 blind button holes in the back of the first panel. Pick 13 mm or 1/2 in.</td></tr>
+<tr><td class="qty">1</td><td><strong>Japanese pull saw, double edge (ryoba), 240 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2vppYvP">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/vzrzh">Amazon / Geniuslink</a></td><td>Cuts the hexagon corners along the traced line; the double edge also rips the blanks. AE: pick Double Edged Saw.</td></tr></tbody></table></section>
+<section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-pet-food-dispenser-level-sensing/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=wooden-hexagon-light-panels">Pet Food Dispenser with Level Light Bar (ESP32) - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-perpetual-calendar-online-sync/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=wooden-hexagon-light-panels">Perpetual LED Calendar with Online Calendar Sync</a></li><li><a href="https://toolknox.github.io/hawkridge-miter-saw-measuring-device/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=wooden-hexagon-light-panels">Miter Saw Measuring Wheel (ESP8266) - remix of Miter Measure</a></li></ul></section>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. AliExpress links on this page are affiliate links too.</p></footer>
+  </main>
+</body>
+</html>

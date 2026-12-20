@@ -162,6 +162,8 @@ If you run Home Assistant, it discovers WLED on its own; add it under Settings >
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-wooden-hexagon-light-panels/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=wooden-hexagon-light-panels)
 - [Bill of Material (PDF)](docs/Wooden%20Hexagon%20Light%20Panels%20with%20WLED%20and%20Hidden%20Buttons%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Wooden%20Hexagon%20Light%20Panels%20with%20WLED%20and%20Hidden%20Buttons%20-%20Build%20Guide.pdf)
 
