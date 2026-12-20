@@ -1,0 +1,1122 @@
+{
+    "favorites": 716,
+    "featureFlag": true,
+    "keywords": [
+        "Nanoleaf",
+        "Wooden lamp",
+        "Lamp",
+        "Lighting",
+        "Wood light",
+        "RGB LEDs",
+        "Fusion 360",
+        "3D printing",
+        "WLED",
+        "WLED ESP32",
+        "Smart lamp",
+        "Smart LEDs",
+        "DIY lamp",
+        "DIY Nanoleaf",
+        "Hexaleaf",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "Penolopy Bulnick",
+    "urlString": "DIY-Wooden-Nanoleaf-Light-Panels",
+    "downloadUrl": "https://content.instructables.com/FDJ/IBTX/LP5HNVTT/FDJIBTXLP5HNVTT.jpg",
+    "publishDate": "2023-11-21 06:08:58.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/",
+    "title": "DIY Wooden Nanoleaf Light Panels",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p>To make this project, I used:<\/p><ul><li>6 pieces of okumè 8 mm plywood (I bought 7 of them in case I messed up something)&nbsp;<\/li><li>3 m of Addressable WS2812B LED strip with 60 LEDs per meter<\/li><li>ESP32 board (D1 mini format is best as it is smaller)<\/li><li>4 12 mm tactile buttons with cap<\/li><li>6 3-pin extension cables for addressable LEDs (the ones with an input and an output connector)&nbsp;<\/li><li>White extension cable with DC barrel jack<\/li><li>5V 4A good quality power supply<\/li><li>62 M3 threaded inserts<\/li><li>20 M3x12 mm screws<\/li><li>20 15 mm wood screws<\/li><li>Thin copper wires for connections<\/li><\/ul><p>Tools I used for this project:<\/p><ul><li>3D printer with white PLA filament<\/li><li>Soldering iron<\/li><li>Hot glue<\/li><li>Drill press with 13 mm hole saw (or forstner bit)<\/li><li>Wood saw<\/li><li>Electric sander<\/li><li>Screwdrivers, pliers and other basic tools<\/li><\/ul>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "F3TNXIULP5HNVTD.jpg",
+        "modifiedDate": "2023-11-19 13:16:24.0",
+        "width": 4172,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FDJ/IBTX/LP5HNVTT/FDJIBTXLP5HNVTT.jpg",
+        "imageNotes": [],
+        "id": "FDJIBTXLP5HNVTT",
+        "height": 3477
+    },
+    "maxStepsAllowed": 151,
+    "id": "ENHB90ZLP5HNVEP",
+    "editVersion": 428,
+    "homePageFeaturedDate": "2023-11-21 07:43:13.0",
+    "views": 47964,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "Penolopy Bulnick",
+    "comments": 50,
+    "author": {
+        "website": {
+            "title": "",
+            "url": ""
+        },
+        "downloadUrl": "https://content.instructables.com/FZ8/Q027/L7887WB3/FZ8Q027L7887WB3.png",
+        "about": "DIY electronics, Arduino and ESP32 projects, home automation and much more! You can find me on YouTube (Giovanni Aggiustatutto) and on Instagram (@giovanniaggiustatutto).",
+        "socialHandles": [
+            {
+                "handle": "Giovanni Aggiustatutto",
+                "title": "YouTube"
+            },
+            {
+                "handle": "giovanniaggiustatutto",
+                "title": "Instagram"
+            }
+        ],
+        "id": "MMWN3O0L7887W9X",
+        "screenName": "Giovanni Aggiustatutto",
+        "isAdmin": false,
+        "followersCount": 671,
+        "recent": [
+            {
+                "urlString": "Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti",
+                "downloadUrl": "https://content.instructables.com/FV6/6FBO/MGJQ2FJU/FV66FBOMGJQ2FJU.jpg",
+                "title": "Portable USB-C Lab Bench Power Supply With Magnetic Lamp"
+            },
+            {
+                "urlString": "ESP32-Irrigation-System-With-Water-Reservoir",
+                "downloadUrl": "https://content.instructables.com/FXU/O0H8/MBM8UVWU/FXUO0H8MBM8UVWU.jpg",
+                "title": "ESP32 Irrigation System With Water Reservoir"
+            },
+            {
+                "urlString": "All-in-one-RGBW-LEDs-Controller-With-Temperature-a",
+                "downloadUrl": "https://content.instructables.com/FGH/FO8G/M7G7O1F8/FGHFO8GM7G7O1F8.jpg",
+                "title": "All-in-one RGBW LEDs Controller With Temperature and PIR Sensors!"
+            },
+            {
+                "urlString": "Solar-Christmas-Lights",
+                "downloadUrl": "https://content.instructables.com/FAP/MXNM/M471JDIO/FAPMXNMM471JDIO.jpg",
+                "title": "Solar Christmas Lights"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 211,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "M1 - Instructables.jpg",
+                    "modifiedDate": "2023-11-19 13:16:13.0",
+                    "width": 4172,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F3T/NXIU/LP5HNVTD/F3TNXIULP5HNVTD.jpg",
+                    "imageNotes": [],
+                    "id": "F3TNXIULP5HNVTD",
+                    "height": 3477
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 1m28s.jpg",
+                    "modifiedDate": "2023-11-21 06:02:48.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPD/KWML/LP8CIXKR/FPDKWMLLP8CIXKR.jpg",
+                    "imageNotes": [],
+                    "id": "FPDKWMLLP8CIXKR",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 8m19s.jpg",
+                    "modifiedDate": "2023-11-21 06:03:03.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8O/YXHE/LP8CIXMM/F8OYXHELP8CIXMM.jpg",
+                    "imageNotes": [],
+                    "id": "F8OYXHELP8CIXMM",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/HJdkuYle_Eg?feature=oembed\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/FCH/0XZM/LP5HNW46/FCH0XZMLP5HNW46.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Giovanni Aggiustatutto",
+                    "embedType": "VIDEO",
+                    "name": "Costruire un prodotto da 200&euro; con 30&euro; - Luci LED Smart Nanoleaf FAI da TE",
+                    "modifiedDate": "2023-11-19 13:16:51.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "FCH0XZMLP5HNW46",
+                    "embedResourceUrl": "https://youtu.be/HJdkuYle_Eg",
+                    "embedHost": "YouTube",
+                    "height": 360
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/",
+            "id": "SCFIUKLLP5HNWQ3",
+            "title": "DIY Wooden Nanoleaf Light Panels",
+            "body": "<p>Hi, I am Giovanni Aggiustatutto and welcome to this Instructable! In this guide we will build some RGB lights to hang on the wall, which have some details that I think are very interesting. In fact, these six wooden hexagons that have LEDs behind them can be put in the combination we want to form different geometries. Also, one of the hexagons has hidden buttons, to turn the lights on or off and change the effects. The first of these hexagons contains a board connected to our Wifi network, which allows you to control the LEDs from your smartphone. If you hadn't figured it out yet, the idea for this project came to me because I had wanted to put Nanoleaf light panels in my room for a long time, but the price was always a bit too high. So I designed and build my own version, in order to get a similar, and maybe better, effect while spending a lot less, and also having some fun. In the end, I think the light panels I've built look great, both when they are lit and when they are off.<\/p><p>As always, I've also made a <a href=\"https://youtu.be/HJdkuYle_Eg\" rel=\"nofollow noopener noreferrer\">video<\/a> about this project, that you can find on my YouTube channel (it has <strong>English subtitles<\/strong>).<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 281,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 2m5s.jpg",
+                    "modifiedDate": "2023-11-20 10:20:41.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F42/QBL8/LP6X3ARV/F42QBL8LP6X3ARV.jpg",
+                    "imageNotes": [],
+                    "id": "F42QBL8LP6X3ARV",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 2m3s.jpg",
+                    "modifiedDate": "2023-11-20 10:20:37.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSY/79UU/LP6X3ARU/FSY79UULP6X3ARU.jpg",
+                    "imageNotes": [],
+                    "id": "FSY79UULP6X3ARU",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 2m30s.jpg",
+                    "modifiedDate": "2023-11-20 10:20:45.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNO/7U0X/LP6X3ARZ/FNO7U0XLP6X3ARZ.jpg",
+                    "imageNotes": [],
+                    "id": "FNO7U0XLP6X3ARZ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 2m48s.jpg",
+                    "modifiedDate": "2023-11-20 10:30:11.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVC/2YZI/LP6X3AVN/FVC2YZILP6X3AVN.jpg",
+                    "imageNotes": [],
+                    "id": "FVC2YZILP6X3AVN",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FLJ/VEHY/LP6X3AVZ/forge-derivs/2c84a0881/Hexagon-jig.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Hexagon-jig.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-11-20 10:30:50.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F2T/QP19/LP6X3AWO/F2TQP19LP6X3AWO.png",
+                        "imageNotes": [],
+                        "id": "F2TQP19LP6X3AWO",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hexagon jig.stl",
+                    "modifiedDate": "2023-11-20 10:30:32.0",
+                    "downloadUrl": "https://content.instructables.com/FLJ/VEHY/LP6X3AVZ/FLJVEHYLP6X3AVZ.stl",
+                    "id": "FLJVEHYLP6X3AVZ",
+                    "embedResourceUrl": "https://content.instructables.com/FLJ/VEHY/LP6X3AVZ/FLJVEHYLP6X3AVZ.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step1/Cutting-the-Hexagons/",
+            "id": "S92FHW4LP5HNWQ7",
+            "title": "Cutting the Hexagons",
+            "body": "<p>The most important part of this project are the wooden hexagons, which will have LEDs behind them. As they will be the only visible part of this project, it is important to spend the right amount of time on this part to make the hexagons precise. As wood I chose okumé plywood, because it has a color and grain that I really like, and then I already used it for another lamp that I built last year and that I put in the same room. However, if you have the right machines and knowledge, you can make the hexagons out of solid wood. To buy the plywood I went to a hardware store, where they cut seven 17x20 cm pieces of 8 mm okumé plywood. The hexagons will actually be six, but I preferred to have one more since mistakes can always happen. From these pieces I need to make hexagons. In order to do this I used a 3D printed template, with which I marked the outlines of the hexagons on the wood using a pencil. Then I cut out the hexagons using a manual mitre saw, which allows you to set an angle at which to make the cuts, which then come out quite accurate. Although it took me a while I cut all the hexagons. Obviously the hexagons didn't come out perfect, so I clamped them together and sanded the sides until they were all at the same height. Then I also sanded the two faces of each hexagon with 180-grit sandpaper. Of course, a CNC machine or a powerful laser cutter would make perfect hexagons in little time, but these are expensive machines that I don't have.<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step1/Cutting-the-Hexagons/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 133,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 1m25s.jpg",
+                    "modifiedDate": "2023-11-20 10:20:33.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIO/O6EC/LP6X3ART/FIOO6ECLP6X3ART.jpg",
+                    "imageNotes": [],
+                    "id": "FIOO6ECLP6X3ART",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 3m15s.jpg",
+                    "modifiedDate": "2023-11-20 10:29:20.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYT/FEIA/LP6X3AUZ/FYTFEIALP6X3AUZ.jpg",
+                    "imageNotes": [],
+                    "id": "FYTFEIALP6X3AUZ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 3m1s.jpg",
+                    "modifiedDate": "2023-11-20 10:29:25.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F05/5R1V/LP6X3AV0/F055R1VLP6X3AV0.jpg",
+                    "imageNotes": [],
+                    "id": "F055R1VLP6X3AV0",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step2/Painting-the-Hexagons/",
+            "id": "SX5SXF7LP5HNWQ8",
+            "title": "Painting the Hexagons",
+            "body": "<p>Now that the hexagons are ready I chose of each one the face with the best grain to leave exposed, although the grain of okumè plywood is generally really good on both faces. In the face that will be behind I put a screw, which I then used to hang the hexagons with some steel wire when I painted them. In fact now came the time to paint the hexagons. To do this I chose water-based clear paint with a satin effect, which I gave with a paint brush. When the first coat was dry I lightly sanded all the hexagons and gave the second coat, and then the third coat as well.<\/p><p>When the paint was dry the finished hexagons turned out great, so we can move on to the next part.&nbsp;<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step2/Painting-the-Hexagons/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 236,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FJ1/JA0J/LP6X3I9I/forge-derivs/a88aa03c1/LED-jig.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "LED-jig.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-11-20 12:23:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FTM/JK8R/LP6X335U/FTMJK8RLP6X335U.png",
+                        "imageNotes": [],
+                        "id": "FTMJK8RLP6X335U",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "LED jig.stl",
+                    "modifiedDate": "2023-11-20 12:23:21.0",
+                    "downloadUrl": "https://content.instructables.com/FJ1/JA0J/LP6X3I9I/FJ1JA0JLP6X3I9I.stl",
+                    "id": "FJ1JA0JLP6X3I9I",
+                    "embedResourceUrl": "https://content.instructables.com/FJ1/JA0J/LP6X3I9I/FJ1JA0JLP6X3I9I.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 4m45s.jpg",
+                    "modifiedDate": "2023-11-20 12:30:28.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FEE/VN44/LP6X3IAU/FEEVN44LP6X3IAU.jpg",
+                    "imageNotes": [],
+                    "id": "FEEVN44LP6X3IAU",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 4m53s.jpg",
+                    "modifiedDate": "2023-11-20 12:29:10.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLP/4T4R/LP6X3IA8/FLP4T4RLP6X3IA8.jpg",
+                    "imageNotes": [],
+                    "id": "FLP4T4RLP6X3IA8",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 4m39s.jpg",
+                    "modifiedDate": "2023-11-20 12:29:06.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FK5/HV0R/LP6X3IA7/FK5HV0RLP6X3IA7.jpg",
+                    "imageNotes": [],
+                    "id": "FK5HV0RLP6X3IA7",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 5m6s.jpg",
+                    "modifiedDate": "2023-11-20 12:33:23.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAA/52FP/LP6X3IHN/FAA52FPLP6X3IHN.jpg",
+                    "imageNotes": [],
+                    "id": "FAA52FPLP6X3IHN",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step3/LEDs/",
+            "id": "S9IEJZNLP5HNWQ9",
+            "title": "LEDs",
+            "body": "<p>Before assembling the structure that will hold the hexagons together, we need to think about the LEDs that will be put behind them, to create the glow effect. For this project I chose a strip of individually addressable WS2812B LEDs, which are RGB LEDs of which you can control the color of each one individually, using a board like an Arduino. Each of the LEDs has three pins: positive and negative for 5V power and one pin for data. The LEDs should be connected one after the other, with the input of one LED connected to the output of the previous one. I will put a segment of 4 LEDs on each side of the back of each hexagon, so since I have 6 hexagons I cut the strip into 36 pieces of 4 LEDs. To make my work easier when I make the connections, I tinned the contacts of all the pieces, although it is definitely a boring work (it's 216 soldering points!). I made a 3D printed template to stick the LEDs on the wood precisely, and of course I positioned them so that the data input of one piece was after the output of the previous one. The idea is that, starting from the first hexagon where the ESP32 will be placed, all the LED segments will connected in cascade, with the output of one segment connected to the input of the next.<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step3/LEDs/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 178,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 5m37s.jpg",
+                    "modifiedDate": "2023-11-20 12:29:14.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGW/TB4N/LP6X3IA9/FGWTB4NLP6X3IA9.jpg",
+                    "imageNotes": [],
+                    "id": "FGWTB4NLP6X3IA9",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3035 E.JPG",
+                    "modifiedDate": "2023-11-20 12:29:18.0",
+                    "width": 3745,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQ4/46NQ/LP6X3IAA/FQ446NQLP6X3IAA.jpg",
+                    "imageNotes": [],
+                    "id": "FQ446NQLP6X3IAA",
+                    "height": 2106
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 5m46s.jpg",
+                    "modifiedDate": "2023-11-20 12:34:44.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F46/L2K0/LP6X3IIN/F46L2K0LP6X3IIN.jpg",
+                    "imageNotes": [],
+                    "id": "F46L2K0LP6X3IIN",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 5m57s.jpg",
+                    "modifiedDate": "2023-11-20 12:42:06.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2M/FW7L/LP6X3IN1/F2MFW7LLP6X3IN1.jpg",
+                    "imageNotes": [],
+                    "id": "F2MFW7LLP6X3IN1",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step4/Connecting-the-LEDs/",
+            "id": "SGPNMVZLP6X3JA7",
+            "title": "Connecting the LEDs",
+            "body": "<p>As I said before, starting from the first hexagon where the ESP32 will be placed, all the LED segments will connected in cascade, with the output of one segment connected to the input of the next. To connect the LED strip pieces to each other, I used some thin copper cable to which I removed the plastic sheath. Then I tinned the cable and used it to connect the data output of a segment to the data input of the other, GND to GND and 5V to 5V.<\/p><p>At one of the junctions I ran wires to the LEDs data input and data output and to the GND and 5V pins. After testing the LEDs, I put hot glue on all the joints, to prevent short circuits between the wires and especially because I really don't trust the double-sided tape behind the LEDs and I don't want them to fall off. Of course I put the LEDs on all hexagons, paying attention to have the data always going in the same direction (it makes the effects look better).<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step4/Connecting-the-LEDs/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 96,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F07/DNS1/LP6X3IK6/forge-derivs/493b23d41/Hub.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Hub.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-11-20 12:38:53.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FGX/5UGE/LP6X31YF/FGX5UGELP6X31YF.png",
+                        "imageNotes": [],
+                        "id": "FGX5UGELP6X31YF",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hub.stl",
+                    "modifiedDate": "2023-11-20 12:38:35.0",
+                    "downloadUrl": "https://content.instructables.com/F07/DNS1/LP6X3IK6/F07DNS1LP6X3IK6.stl",
+                    "id": "F07DNS1LP6X3IK6",
+                    "embedResourceUrl": "https://content.instructables.com/F07/DNS1/LP6X3IK6/F07DNS1LP6X3IK6.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FRU/9TZD/LP6X3IK7/forge-derivs/319d446f1/Link.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Link.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-11-20 12:38:53.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F6Q/8CJ1/LP6X2X8R/F6Q8CJ1LP6X2X8R.png",
+                        "imageNotes": [],
+                        "id": "F6Q8CJ1LP6X2X8R",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Link.stl",
+                    "modifiedDate": "2023-11-20 12:38:36.0",
+                    "downloadUrl": "https://content.instructables.com/FRU/9TZD/LP6X3IK7/FRU9TZDLP6X3IK7.stl",
+                    "id": "FRU9TZDLP6X3IK7",
+                    "embedResourceUrl": "https://content.instructables.com/FRU/9TZD/LP6X3IK7/FRU9TZDLP6X3IK7.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FH2/NZYQ/LP6X3IK8/forge-derivs/8c5a8be71/Electronics-enclosure.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Electronics-enclosure.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-11-20 12:38:54.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMF/WNGK/LP6X2X8S/FMFWNGKLP6X2X8S.png",
+                        "imageNotes": [],
+                        "id": "FMFWNGKLP6X2X8S",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electronics enclosure.stl",
+                    "modifiedDate": "2023-11-20 12:38:36.0",
+                    "downloadUrl": "https://content.instructables.com/FH2/NZYQ/LP6X3IK8/FH2NZYQLP6X3IK8.stl",
+                    "id": "FH2NZYQLP6X3IK8",
+                    "embedResourceUrl": "https://content.instructables.com/FH2/NZYQ/LP6X3IK8/FH2NZYQLP6X3IK8.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 3m35s.jpg",
+                    "modifiedDate": "2023-11-20 12:41:06.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F13/EUR0/LP6X3IL8/F13EUR0LP6X3IL8.jpg",
+                    "imageNotes": [],
+                    "id": "F13EUR0LP6X3IL8",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 3m48s.jpg",
+                    "modifiedDate": "2023-11-20 12:41:11.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FON/1NMI/LP6X3IL9/FON1NMILP6X3IL9.jpg",
+                    "imageNotes": [],
+                    "id": "FON1NMILP6X3IL9",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 3m59s.jpg",
+                    "modifiedDate": "2023-11-20 12:41:15.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7A/FZLK/LP6X3ILA/F7AFZLKLP6X3ILA.jpg",
+                    "imageNotes": [],
+                    "id": "F7AFZLKLP6X3ILA",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3220.JPG",
+                    "modifiedDate": "2023-11-20 12:48:02.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWP/8Q7H/LP6X3IVD/FWP8Q7HLP6X3IVD.jpg",
+                    "imageNotes": [],
+                    "id": "FWP8Q7HLP6X3IVD",
+                    "height": 2806
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step5/3D-Printed-Parts/",
+            "id": "SYOZDT7LP5HNWQA",
+            "title": "3D Printed Parts",
+            "body": "<p>Now we can move on to the structure that will hold the hexagons together. While I was building the hexagons, the 3D printer made all the parts that I designed to connect the hexagons to each other and hang them on the wall (STL files for 3D printing are below). Behind the first hexagon will be a part that will contain the electronics and the ESP32. The other hexagons will have another part behind them, something like a hub, which has spaces where you can fit arms to join the hexagons together in all possible combinations.<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step5/3D-Printed-Parts/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 152,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m48s.jpg",
+                    "modifiedDate": "2023-11-20 12:47:20.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F17/2D78/LP6X3IU8/F172D78LP6X3IU8.jpg",
+                    "imageNotes": [],
+                    "id": "F172D78LP6X3IU8",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m19s.jpg",
+                    "modifiedDate": "2023-11-20 12:47:24.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FH3/4S9W/LP6X3IU9/FH34S9WLP6X3IU9.jpg",
+                    "imageNotes": [],
+                    "id": "FH34S9WLP6X3IU9",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m32s.jpg",
+                    "modifiedDate": "2023-11-20 12:47:28.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXD/IBYY/LP6X3IUA/FXDIBYYLP6X3IUA.jpg",
+                    "imageNotes": [],
+                    "id": "FXDIBYYLP6X3IUA",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m45s.jpg",
+                    "modifiedDate": "2023-11-20 12:47:31.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOT/772I/LP6X3IUB/FOT772ILP6X3IUB.jpg",
+                    "imageNotes": [],
+                    "id": "FOT772ILP6X3IUB",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FBI/A5IN/LP6X3IWG/forge-derivs/934489b31/Center-jig.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Center-jig.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-11-20 12:48:55.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FEW/KN6T/LP6X3IXK/FEWKN6TLP6X3IXK.png",
+                        "imageNotes": [],
+                        "id": "FEWKN6TLP6X3IXK",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Center jig.stl",
+                    "modifiedDate": "2023-11-20 12:48:39.0",
+                    "downloadUrl": "https://content.instructables.com/FBI/A5IN/LP6X3IWG/FBIA5INLP6X3IWG.stl",
+                    "id": "FBIA5INLP6X3IWG",
+                    "embedResourceUrl": "https://content.instructables.com/FBI/A5IN/LP6X3IWG/FBIA5INLP6X3IWG.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step6/The-Structure/",
+            "id": "SIKVFZFLP6X3JAD",
+            "title": "The Structure",
+            "body": "<p>First, I took the pieces I had 3D printed, and put threaded inserts in the holes using a soldering iron set to a slightly higher temperature than the printing temperature of the PLA. The inserts will then be used to screw the arms that will hold the hexagons together. These pieces need to be screwed into the center of the hexagons. Having cut the hexagons by hand, they did not come out perfect, so finding the center was not easy and took quite a bit of measurements (in the picture I show how I managed to find the center). Once I found the center I used a 3D printed jig to fix the pieces in the right position using some wood screws, being careful that the side of the hubs was parallel to the side of the hexagon. To run the LED cables, I made a groove in the 3D printed part.<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step6/The-Structure/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 217,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3121.JPG",
+                    "modifiedDate": "2023-11-20 12:50:02.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSD/X1L4/LP6X3IXW/FSDX1L4LP6X3IXW.jpg",
+                    "imageNotes": [],
+                    "id": "FSDX1L4LP6X3IXW",
+                    "height": 2806
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m58s.jpg",
+                    "modifiedDate": "2023-11-20 12:52:28.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1V/LA88/LP6X3IZA/F1VLA88LP6X3IZA.jpg",
+                    "imageNotes": [],
+                    "id": "F1VLA88LP6X3IZA",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 7m20s.jpg",
+                    "modifiedDate": "2023-11-20 12:52:32.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1K/QA8K/LP6X3IZB/F1KQA8KLP6X3IZB.jpg",
+                    "imageNotes": [],
+                    "id": "F1KQA8KLP6X3IZB",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 7m22s.jpg",
+                    "modifiedDate": "2023-11-20 12:52:36.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FT8/WLXG/LP6X3IZC/FT8WLXGLP6X3IZC.jpg",
+                    "imageNotes": [],
+                    "id": "FT8WLXGLP6X3IZC",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Schematic.pdf",
+                    "modifiedDate": "2023-11-20 12:55:39.0",
+                    "downloadUrl": "https://content.instructables.com/F8V/P2X6/LP6X3J1Z/F8VP2X6LP6X3J1Z.pdf",
+                    "id": "F8VP2X6LP6X3J1Z"
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step7/Connections/",
+            "id": "SY716SSLP5HNWQB",
+            "title": "Connections",
+            "body": "<p>To carry data and power to all the LEDs while maintaining flexibility in the positioning of the hexagons, they will be connected in cascade. This means that each hexagon will have an input and an output connector. To make these connections, I bought some 60 cm 3-pin extension cables designed for the LED strips, which have an input connector at one end and an output connector at the other. I cut these cables into two pieces, to end up having the input connector with 21 cm of cable and the output connector with 5 cm of cable. Then I soldered the LED power (positive and negative) to the two 5V cables (red and white) of the input connector, and also to the 5V cables of the output connector, to give power also to the next hexagon. Instead, the data input of the first LED is soldered to the green wire of the input connector, and the data output of the last LED goes to the green wire of the output connector. I protected these connections with heat shrinking tube, and put them in the space in the center hub of the hexagon. The schematic of the connections is in the PDF file below.&nbsp;<\/p><p>So one hexagon is finished, and with a little magic four more were created.<\/p><p><br><\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step7/Connections/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 244,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 9m2s.jpg",
+                    "modifiedDate": "2023-11-20 13:01:34.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2U/HH2T/LP6X3J76/F2UHH2TLP6X3J76.jpg",
+                    "imageNotes": [],
+                    "id": "F2UHH2TLP6X3J76",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 8m19s.jpg",
+                    "modifiedDate": "2023-11-20 13:01:37.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQV/LZZR/LP6X3J77/FQVLZZRLP6X3J77.jpg",
+                    "imageNotes": [],
+                    "id": "FQVLZZRLP6X3J77",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 8m35s.jpg",
+                    "modifiedDate": "2023-11-20 13:01:41.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKL/ZALT/LP6X3J78/FKLZALTLP6X3J78.jpg",
+                    "imageNotes": [],
+                    "id": "FKLZALTLP6X3J78",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 8m45s.jpg",
+                    "modifiedDate": "2023-11-20 13:01:45.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZG/VG59/LP6X3J79/FZGVG59LP6X3J79.jpg",
+                    "imageNotes": [],
+                    "id": "FZGVG59LP6X3J79",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 8m56s.jpg",
+                    "modifiedDate": "2023-11-20 13:01:50.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2Q/UN9M/LP6X3J7A/F2QUN9MLP6X3J7A.jpg",
+                    "imageNotes": [],
+                    "id": "F2QUN9MLP6X3J7A",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F5D/C2TX/LSIY2JRN/forge-derivs/74b21cba1/Hole-jig.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Hole-jig.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-02-12 12:41:44.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FG4/3R2U/LSIY3IQ8/FG43R2ULSIY3IQ8.png",
+                        "imageNotes": [],
+                        "id": "FG43R2ULSIY3IQ8",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hole jig.stl",
+                    "modifiedDate": "2024-02-12 12:41:27.0",
+                    "downloadUrl": "https://content.instructables.com/F5D/C2TX/LSIY2JRN/F5DC2TXLSIY2JRN.stl",
+                    "id": "F5DC2TXLSIY2JRN",
+                    "embedResourceUrl": "https://content.instructables.com/F5D/C2TX/LSIY2JRN/F5DC2TXLSIY2JRN.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step8/Hidden-Switch/",
+            "id": "S9DARJ5LP5HNWQC",
+            "title": "Hidden Switch",
+            "body": "<p>These five hexagons could already be assembled together, but the one where we will put the ESP32 board, which will control the LEDs, is still missing. For this hexagon I used a slightly different 3D printed piece than the others, which has more space for the ESP32. I wanted to put a button to turn on the LEDs, and I wanted to do something cool. So, this hexagon will have hidden buttons behind it, that we can use to turn the LEDs on and off and change the effects just by pressing on the hexagon. How cool is that!&nbsp;<\/p><p>The buttons I will use are some 12 mm tactile buttons with their cap, which are small enough to fit in the space between the hexagon and the wall, while requiring enough force to be activated to hold the weight of the hexagon. First, I drilled 4 non-through 13 mm holes in the wood, using a drill press with a depth stop and another 3D printed template for positioning the holes. Into these holes the top of the buttons fits perfectly, while the base of the buttons fits into the spaces I made in the 3D printed part. To each button I soldered two wires, which I threaded into the holes in the 3D printed piece. Then I glued the buttons with hot glue to both the 3D printed piece and the wooden hexagon. This mechanism works great, and the buttons hold the hexagon perfectly.<\/p><p><br><\/p><p><br><\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step8/Hidden-Switch/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 563,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 9m14s.jpg",
+                    "modifiedDate": "2023-11-20 13:04:49.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDG/3R50/LP6X3JFJ/FDG3R50LP6X3JFJ.jpg",
+                    "imageNotes": [],
+                    "id": "FDG3R50LP6X3JFJ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 9m16s.jpg",
+                    "modifiedDate": "2023-11-20 13:04:54.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4Q/HX4R/LP6X3JFK/F4QHX4RLP6X3JFK.jpg",
+                    "imageNotes": [],
+                    "id": "F4QHX4RLP6X3JFK",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step9/Installing-WLED/",
+            "id": "SL53BSOLP5HNWQD",
+            "title": "Installing WLED",
+            "body": "<p>As I said, the LEDs will be controlled by an ESP32 board connected to a WiFi network, that will give them smart functionalities, like controlling them from our smartphone or integrating them in our smart home. To do this I flashed the ESP32 board with the WLED firmware, and, good news, for setting it up isn't required any coding. To upload the WLED firmware on the board, take the following steps:<\/p><ul> <li>Go to install.wled.me on your browser<\/li> <li>Choose the \u201cplain\u201d version and click \u201cInstall\u201d<\/li> <li>When the window for choosing the device opens, connect the ESP32 to the computer and click on the device that appears<\/li> <li>Install WLED on the ESP32<\/li> <li>Insert your WiFi ssid and password<\/li> <li>Once the device is connected to WiFi, click \"visit device\" to go to the web page from which we will be able control the LEDs<\/li><\/ul><p>Now that WLED is installed, we need to configure some settings:<\/p><ul> <li>First go to the settings page and into the network settings, to set a static IP address for the ESP32; this is necessary because that's the address you will use to open the web page to control the LEDs<\/li><\/ul><p>Then go into the LEDs preferences and:<\/p><ul> <li>Set the maximum current that the LEDs can draw; although I will use a 4A power supply, I set it to 2000mA to be safe<\/li> <li>Set the number of LEDs, if you have made 6 hexagons it will be 144; the LED type can be left to the default setting (WS281x)<\/li> <li>Set \"Button 0 GPIO\" to 27 and \"Pushbutton\" and \"Button 1 GPIO\" to 25 and \"Pushbutton\"; these are the two pins for the buttons that we talked about in Step 8<\/li><\/ul><p>Button 0 requires no configuration, as it is by default the button that turns on and off the LEDs. Button 1 also has a default configuration that cycles trough effects and adjusts brightness if the button is held down for a few seconds. However I didn't like this configuration, and I wanted this button to cycle through my WLED preset, that contain the few effects I really like. To do this:<\/p><ul> <li>Save your favorite effects in different presets that have consecutive numbers, using the \"+ Preset\" button from the home screen<\/li> <li>Create another preset and turn off \"Use current state\"<\/li> <li>In the API command box, paste the following code, where the P1 value is set to the number of the first preset (in this case it is 1) and the P2 value is set to the number of the last preset (in this case it is 3):<\/li><\/ul><pre class=\"ql-syntax\" spellcheck=\"false\">win&amp;P1=1&amp;P2=3PL=~<br><\/pre><ul> <li>Save this preset with ID 250<\/li> <li>Go into Time &amp; Macros settings, and look for the table of button actions<\/li> <li>There, under \"short on-&gt;off\", insert the the ID of the preset we just created, that in my case was 250, in the row of \"Button 1\"<\/li> <li>Save your configuration<\/li><\/ul><p>This is the basic configuration to get this project to work, but if you want you can configure many more things in WLED, like making playlists of presets or choosing a preset with a particular effect to be shown when the ESP32 is powered on.<\/p><p>If you have a Home Assistant installation running, the WLED device will be automatically discovered by Home Assistant. This way you can integrate the hexagon lights to the rest of your smart home and control them from outside the local network.&nbsp;<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step9/Installing-WLED/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 262,
+            "files": [
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Schematic.pdf",
+                    "modifiedDate": "2023-11-21 05:47:50.0",
+                    "downloadUrl": "https://content.instructables.com/FS8/5NSP/LP8CIWS7/FS85NSPLP8CIWS7.pdf",
+                    "id": "FS85NSPLP8CIWS7"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3151.JPG",
+                    "modifiedDate": "2023-11-21 05:52:44.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F69/WCYX/LP8CIWTW/F69WCYXLP8CIWTW.jpg",
+                    "imageNotes": [],
+                    "id": "F69WCYXLP8CIWTW",
+                    "height": 2806
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 10m41s.jpg",
+                    "modifiedDate": "2023-11-21 05:52:59.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0V/1NGQ/LP8CIWVB/F0V1NGQLP8CIWVB.jpg",
+                    "imageNotes": [],
+                    "id": "F0V1NGQLP8CIWVB",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 10m13s.jpg",
+                    "modifiedDate": "2023-11-21 05:53:07.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F3V/22Z9/LP8CIWVD/F3V22Z9LP8CIWVD.jpg",
+                    "imageNotes": [],
+                    "id": "F3V22Z9LP8CIWVD",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 10m31s.jpg",
+                    "modifiedDate": "2023-11-21 05:53:11.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVB/CM9Z/LP8CIWVE/FVBCM9ZLP8CIWVE.jpg",
+                    "imageNotes": [],
+                    "id": "FVBCM9ZLP8CIWVE",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step10/Final-Connections/",
+            "id": "SNRW98ALP5HNWQE",
+            "title": "Final Connections",
+            "body": "<p>Now we still need to connect ESP32 to the buttons and LEDs. I soldered the LEDs data input directly to pin 2 of the ESP32, as well as two wires to GND and VCC. The buttons will be connected in parallel forming two pairs that I connected to pins 25 and 27 on the board, so two buttons will be used to turn on the LEDs and two others to change the effects. Then at the LED output of this hexagon I soldered a connector, to which I will connect the next hexagon. To power the LEDs I will use a 5V and 4A power supply. To connect it to the first hexagon to power the LEDs I found an extension cable that has the same connector as the power supply, which having a white cable will show less on the wall. After securing the ESP32 with a zip tie to the 3D printed part, I soldered the black wire of the extension cord to all the negatives (GND of the LEDs, GND of the ESP32, white wire of the output connector and one pin of the four buttons), and the red wire to all the positives (5V of the LEDs, VCC of the ESP32, red wire of the output connector). The schematics of the connections is in the files below.To get the cable out, I created three spaces in the 3D printed part, so that you can choose which one to use depending on the orientation of the hexagon. After tidying the cables with some zip ties, the connections are done.<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step10/Final-Connections/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 305,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3220.JPG",
+                    "modifiedDate": "2023-11-21 05:57:16.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBH/J8AS/LP8CIX4Y/FBHJ8ASLP8CIX4Y.jpg",
+                    "imageNotes": [],
+                    "id": "FBHJ8ASLP8CIX4Y",
+                    "height": 2806
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m25s.jpg",
+                    "modifiedDate": "2023-11-21 05:56:20.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9N/4PIM/LP8CIX1P/F9N4PIMLP8CIX1P.jpg",
+                    "imageNotes": [],
+                    "id": "F9N4PIMLP8CIX1P",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 11m22s.jpg",
+                    "modifiedDate": "2023-11-21 05:59:16.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8N/IZS8/LP8CIX8A/F8NIZS8LP8CIX8A.jpg",
+                    "imageNotes": [],
+                    "id": "F8NIZS8LP8CIX8A",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 6m58s.jpg",
+                    "modifiedDate": "2023-11-21 05:59:33.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYW/A0LM/LP8CIX9Y/FYWA0LMLP8CIX9Y.jpg",
+                    "imageNotes": [],
+                    "id": "FYWA0LMLP8CIX9Y",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step11/Creating-a-Geometry/",
+            "id": "SRQKQ6ELP5HNWQF",
+            "title": "Creating a Geometry",
+            "body": "<p>Now that the last hexagon is finished we can join them together to create the shape we want. The first hexagon is the one with the electronics, to which I put on the side one of the others. To join them together I used 3D printed arms, which fit perfectly into the spaces of the hub that\u2019s the hexagons. These pieces have holes at both ends, with which we can screw them to the threaded inserts using M3 screws. Two of the holes actually have a slot, which can be used to compensate for minor differences between the sizes of the different hexagons while keeping the gap between the hexagons the same. This part caused some problems, as the hexagons were cut by hand and thus aren't perfect, so the gap between them was not perfectly straight. I know this may seem a minor issue, but I'm really precise for aesthetical details. Once the first two hexes were joined, I connected the output connector of the first one to the input of the second one, running the cable through the slot that is in the piece joining them, where it should fit nicely. Following the same process I then added the other hexagons as well, and watching the project taking shape was amazing. For the shape, the only limit is our imagination, and after a bit of testing I found a shape that adapts to the space where I want to put the hexagons.&nbsp;<\/p><p>Now we just need to hang the hexagons on the wall, and to do that I created a small step in the inside space of all the 3D printed parts, that allows them to be hung with nails while maintaining them completely hidden. I put the hexagon lights over my desk, where I could hide the power supply behind some drawers.<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step11/Creating-a-Geometry/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 68,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_3263.JPG",
+                    "modifiedDate": "2023-11-21 06:00:25.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVG/UF2P/LP8CIXEY/FVGUF2PLP8CIXEY.jpg",
+                    "imageNotes": [],
+                    "id": "FVGUF2PLP8CIXEY",
+                    "height": 4000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 8m7s.jpg",
+                    "modifiedDate": "2023-11-21 06:00:44.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKK/LL5B/LP8CIXGS/FKKLL5BLP8CIXGS.jpg",
+                    "imageNotes": [],
+                    "id": "FKKLL5BLP8CIXGS",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video - frame at 10m55s.jpg",
+                    "modifiedDate": "2023-11-21 06:01:18.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFM/YTSS/LP8CIXII/FFMYTSSLP8CIXII.jpg",
+                    "imageNotes": [],
+                    "id": "FFMYTSSLP8CIXII",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Wooden-Nanoleaf-Light-Panels/step12/Finished/",
+            "id": "S3SST1TLP5HNWQG",
+            "title": "Finished!",
+            "body": "<p>Our hexagon lights are finished and in my opinion they look amazing, both when they are lit and when they are off. Although this project is completed, I will continue thinking about a \u201cversion 2.0\u201d of the hexagon lights, with some improvements. However I hope you found this guide interesting and maybe useful. To see more details about this project, watch the <a href=\"https://youtu.be/HJdkuYle_Eg\" rel=\"nofollow noopener noreferrer\">video on my YouTube channel<\/a>. Bye!&nbsp;<\/p>",
+            "url": "https://www.instructables.com/DIY-Wooden-Nanoleaf-Light-Panels/step12/Finished/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "leds",
+            "title": "LEDs",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/ENHB90ZLP5HNVEP",
+    "modifiedDate": "2024-02-13 00:29:03.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Video - frame at 2m38s.jpg",
+            "modifiedDate": "2023-11-20 10:20:50.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FS9/RMS1/LP6X3AS2/FS9RMS1LP6X3AS2.jpg",
+            "imageNotes": [],
+            "id": "FS9RMS1LP6X3AS2",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "IMG_3225.JPG",
+            "modifiedDate": "2023-11-21 05:57:02.0",
+            "width": 5000,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FB8/CC8J/LP8CIX3B/FB8CC8JLP8CIX3B.jpg",
+            "imageNotes": [],
+            "id": "FB8CC8JLP8CIX3B",
+            "height": 2806
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Video - frame at 10m6s.jpg",
+            "modifiedDate": "2023-11-21 05:53:03.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F2Q/FXPM/LP8CIWVC/F2QFXPMLP8CIWVC.jpg",
+            "imageNotes": [],
+            "id": "F2QFXPMLP8CIWVC",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "IMG_3166.JPG",
+            "modifiedDate": "2023-11-20 12:52:21.0",
+            "width": 5000,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FOQ/KX6J/LP6X3IZ9/FOQKX6JLP6X3IZ9.jpg",
+            "imageNotes": [],
+            "id": "FOQKX6JLP6X3IZ9",
+            "height": 2806
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Video - frame at 4m10s.jpg",
+            "modifiedDate": "2023-11-20 12:29:22.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FX9/61OU/LP6X3IAB/FX961OULP6X3IAB.jpg",
+            "imageNotes": [],
+            "id": "FX961OULP6X3IAB",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Video - frame at 5m34s.jpg",
+            "modifiedDate": "2023-11-20 12:34:48.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FID/LL8N/LP6X3IIO/FIDLL8NLP6X3IIO.jpg",
+            "imageNotes": [],
+            "id": "FIDLL8NLP6X3IIO",
+            "height": 2160
+        }
+    ],
+    "suppliesFiles": [{
+        "image": true,
+        "embedType": "NONE",
+        "name": "IMG_2908 E.JPG",
+        "modifiedDate": "2023-11-19 13:18:56.0",
+        "width": 4000,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FQU/J6EE/LP5HNWPM/FQUJ6EELP5HNWPM.jpg",
+        "imageNotes": [],
+        "id": "FQUJ6EELP5HNWPM",
+        "height": 2304
+    }],
+    "status": "PUBLISHED",
+    "featuredDate": "2023-11-21 07:43:13.0"
+}
